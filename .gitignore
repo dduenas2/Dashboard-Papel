@@ -1,0 +1,36 @@
+# ──────────────────────────────────────────────────────────────
+# Datos confidenciales — Sacos Odempa · Smurfit Westrock
+# NO subir nunca al repositorio
+# ──────────────────────────────────────────────────────────────
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# PDFs generados localmente (manuales, reportes)
+*.pdf
+
+# Scripts auxiliares temporales
+_*.py
+_*.sh
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+*~
+
+# Editores e IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backups
+*.bak
+*.tmp
+*.old
+
+# OneDrive lock files
+~$*
